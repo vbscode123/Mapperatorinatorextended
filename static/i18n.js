@@ -22,6 +22,7 @@ const I18n = (function() {
     const DEFAULT_LANGUAGE = 'en';
     const SUPPORTED_LANGUAGES = [
         { code: 'en', name: 'English' },
+        { code: 'de', name: 'Deutsch' },
         { code: 'zh-CN', name: '简体中文' },
         { code: 'bpd_catgirl', name: 'BPD Catgirl' }
     ];
